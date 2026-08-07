@@ -1,0 +1,4 @@
+[10:42:17] ALERT MEDIUM — Possible Phishing Communication Detected
+event_id=PH-017
+indicator=domain_similarity + credential_request + urgency
+action=review communication register

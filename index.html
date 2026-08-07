@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dashboard CTF didattica su cyber awareness, social honeypot e sicurezza navale simulata.">
+  <title>Albano Matteo · Naval Cyber Awareness CTF</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <!-- L'osservazione del codice è parte della challenge. Prima traccia: AWARENESS. -->
+  <aside class="rail">
+    <a class="brand" href="#top"><span class="brand-mark">NC</span><span><b>NAVAL CYBER LAB</b><small>TRAINING ENVIRONMENT</small></span></a>
+    <nav aria-label="Navigazione principale">
+      <a class="active" href="#missione">⌂ Dashboard</a>
+      <a href="#scenari">⚑ CTF Challenge</a>
+      <a href="#metodo">◈ Cyber Procedures</a>
+      <a href="#tesi">▣ Training Manuals</a>
+    </nav>
+    <div class="rail-note"><span>AMBIENTE DIDATTICO</span><p>Dati e operazioni sono interamente simulati. Nessun sistema reale viene coinvolto.</p></div>
+  </aside>
+
+  <main id="top">
+    <header class="topbar"><span>CYBER AWARENESS / SOCIAL HONEYPOT</span><div><i></i> LAB ONLINE <b id="clock">--:--</b></div></header>
+
+    <section class="hero" id="missione">
+      <div class="hero-copy">
+        <span class="eyebrow">PROPOSTA SPERIMENTALE · A.A. 2025/2026</span>
+        <h1>OSSERVA.<br><em>ANALIZZA.</em><br>VERIFICA.</h1>
+        <p>Tre challenge CTF in un contesto navale simulato per trasformare la teoria su honeypot, profili malevoli e T‑Pot in un'esperienza pratica di Cyber Awareness.</p>
+        <a class="primary" href="#scenari">INIZIA LA SESSIONE <span>↘</span></a>
+      </div>
+      <div class="radar-card">
+        <div class="radar"><span></span><span></span><span></span><i></i></div>
+        <div class="radar-meta"><span>SETTORE</span><b>MARITIME / TRAINING</b><span>CLASSIFICAZIONE</span><b>SIMULATO</b></div>
+        <div class="live-alerts"><b>SECURITY ALERTS</b><span><i></i> Phishing communication detected</span><span><i></i> Coordinated bot activity</span><span><i></i> Honeypot interaction logged</span></div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Avanzamento">
+      <article><span>CHALLENGE RISOLTE</span><strong id="solvedCount">0</strong><small>/ 8</small></article>
+      <article><span>PUNTEGGIO</span><strong id="score">0000</strong><small>/ 1500 XP</small></article>
+      <article><span>AVANZAMENTO</span><strong id="progressText">0%</strong><div class="bar"><i id="progressBar"></i></div></article>
+      <article><label for="callsign">CALLSIGN</label><input id="callsign" placeholder="Nome o team" autocomplete="off"></article>
+    </section>
+
+    <section class="section" id="scenari">
+      <div class="section-head"><div><span>01 / MISSION DECK</span><h2>OTTO LIVELLI.<br>UN SOLO METODO.</h2></div><p>Esplora i materiali, interpreta gli indizi e invia la flag. I progressi sono salvati solo in questo browser.</p></div>
+      <div class="scenario-tabs" role="tablist" aria-label="Seleziona scenario">
+        <button class="scenario-tab active" data-scenario="1" role="tab"><span>01</span><b>Awareness Portal</b><small>Osservazione</small></button>
+        <button class="scenario-tab" data-scenario="2" role="tab"><span>02</span><b>Mission Briefing</b><small>Analisi documentale</small></button>
+        <button class="scenario-tab" data-scenario="3" role="tab"><span>03</span><b>Comms Security</b><small>Phishing & log</small></button>
+        <button class="scenario-tab" data-scenario="4" role="tab"><span>04</span><b>Password Watch</b><small>Credential hygiene</small></button>
+        <button class="scenario-tab" data-scenario="5" role="tab"><span>05</span><b>Social Bot Radar</b><small>Coordination</small></button>
+        <button class="scenario-tab" data-scenario="6" role="tab"><span>06</span><b>Honeypot Trace</b><small>Telemetry</small></button>
+        <button class="scenario-tab" data-scenario="7" role="tab"><span>07</span><b>T-Pot Fusion</b><small>Correlation</small></button>
+        <button class="scenario-tab" data-scenario="8" role="tab"><span>08</span><b>ML Review</b><small>False positives</small></button>
+      </div>
+      <article class="challenge" id="challengePanel" aria-live="polite"></article>
+    </section>
+
+    <section class="method section" id="metodo">
+      <div class="section-head compact"><div><span>02 / ANALYSIS LOOP</span><h2>DAL SEGNALE<br>ALL'EVIDENZA.</h2></div></div>
+      <ol>
+        <li><b>01</b><h3>OSSERVA</h3><p>Esamina pagine, documenti, sorgente e registri senza formulare conclusioni premature.</p></li>
+        <li><b>02</b><h3>CORRELA</h3><p>Collega timestamp, mittenti, URL e anomalie per distinguere rumore e indicatori.</p></li>
+        <li><b>03</b><h3>VERIFICA</h3><p>Confronta l'ipotesi con le evidenze disponibili e conserva la provenienza del dato.</p></li>
+        <li><b>04</b><h3>RISPONDI</h3><p>Invia la flag e registra il risultato dell'attività in forma locale e aggregabile.</p></li>
+      </ol>
+    </section>
+
+    <section class="thesis section" id="tesi">
+      <div class="section-head"><div><span>03 / RESEARCH CONTEXT</span><h2>TEORIA CHE DIVENTA<br>ESPERIENZA.</h2></div><p>La dashboard estende il lavoro “Social Honeypot: rilevamento dei profili malevoli nei social network” con una componente sperimentale controllata.</p></div>
+      <div class="concept-grid">
+        <article><span>HONEYPOT</span><h3>Osservare l'attaccante</h3><p>Un ambiente esca raccoglie segnali sulle tecniche utilizzate senza sostituire gli strumenti tradizionali di difesa.</p></article>
+        <article><span>SOCIAL HONEYPOT</span><h3>Profili e interazioni</h3><p>Account controllati aiutano a studiare spammer, bot, phishing e comportamenti fraudolenti sulle piattaforme social.</p></article>
+        <article><span>T‑POT</span><h3>Telemetria centralizzata</h3><p>Una piattaforma open source integra più honeypot e strumenti di analisi per visualizzare eventi e minacce.</p></article>
+        <article><span>MACHINE LEARNING</span><h3>Classificare anomalie</h3><p>I dati raccolti alimentano modelli capaci di riconoscere pattern sospetti, con attenzione a qualità, bias e falsi positivi.</p></article>
+      </div>
+      <div class="limits"><b>LIMITI DA PRESERVARE</b><span>Privacy e minimizzazione dei dati</span><span>Ambienti isolati e controllati</span><span>Validazione umana dei risultati</span><span>Nessuna attribuzione automatica</span></div>
+    </section>
+
+    <footer><div><b>NAVAL CYBER AWARENESS CTF</b></div><p>Uso esclusivamente didattico. Nessun dato personale viene trasmesso o raccolto.</p><button id="reset">AZZERA SESSIONE</button></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

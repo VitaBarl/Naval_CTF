@@ -1,0 +1,5 @@
+2026-05-14T10:31:06Z CM-114 sender=meteo@navy-training.test subject="Bollettino meteo" status=verified
+2026-05-14T10:37:22Z CM-115 sender=ops@navy-training.test subject="Aggiornamento turno" status=verified
+2026-05-14T10:42:17Z PH-017 sender=security@navy-trainlng.test subject="URGENTE: verifica credenziali entro 10 minuti" url=hxxps://navy-trainlng.test/auth status=suspicious
+2026-05-14T10:42:18Z PH-017 evidence="COMMS {phishing_identified}"
+2026-05-14T10:51:44Z CM-116 sender=briefing@navy-training.test subject="Verbale missione" status=verified

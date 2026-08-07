@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Disallow: /public/challenges/scenario-2/mission-ready.txt

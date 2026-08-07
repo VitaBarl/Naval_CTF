@@ -1,0 +1,3 @@
+PAGINA DIAGNOSTICA — USO DIDATTICO
+Controllo briefing: COMPLETATO
+Flag: NAVAL {mission_ready}

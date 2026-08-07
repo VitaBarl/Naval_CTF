@@ -1,0 +1,8 @@
+timestamp,sensor,source_token,event
+14:01:20,Cowrie,SRC-18,ssh_scan
+14:03:09,Cowrie,SRC-77,ssh_login_failed
+14:04:31,Dionaea,SRC-77,smb_probe
+14:06:58,Honeytrap,SRC-77,tcp_connect
+14:12:04,Cowrie,SRC-44,ssh_scan
+14:29:11,Dionaea,SRC-12,http_probe
+# correlation result: TPOT {source_correlated}

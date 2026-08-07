@@ -1,0 +1,7 @@
+14:21:02 session=HP-201 source=SRC-11 action=scan port=22
+14:23:17 session=HP-204 source=SRC-84 action=scan port=22
+14:23:42 session=HP-204 source=SRC-84 action=login result=failed user=admin
+14:24:08 session=HP-204 source=SRC-84 action=http_get path=/admin/export
+14:27:50 session=HP-209 source=SRC-32 action=scan port=80
+observation=HONEYPOT {interaction_logged}
+note=The source token is an observation, not an attribution to a person or organisation.

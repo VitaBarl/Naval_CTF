@@ -1,0 +1,9 @@
+NAVAL CYBER AWARENESS PORTAL
+Documento pubblico di formazione — scenario simulato.
+
+Promemoria operativo:
+- verificare sempre provenienza e integrità dei contenuti;
+- non inserire credenziali dopo aver seguito link non verificati;
+- segnalare richieste anomale al referente di sicurezza.
+
+Seconda traccia: _COMPLETE_2026}

@@ -1,0 +1,5 @@
+record,malicious_score,missing_features,account_type,decision
+U-101,0.94,0.02,unknown,block_candidate
+U-104,0.18,0.00,personal,allow
+U-109,0.89,0.60,institutional_feed,human_review
+U-115,0.76,0.04,unknown,monitor
